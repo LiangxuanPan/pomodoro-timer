@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>番茄钟</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div class="titlebar">
+      <span class="title">🍅 番茄钟</span>
+      <div class="titlebar-btns">
+        <button class="tb-btn" id="btn-min" title="最小化">─</button>
+        <button class="tb-btn" id="btn-close" title="关闭">✕</button>
+      </div>
+    </div>
+
+    <div class="timer-container">
+      <svg class="progress-ring" viewBox="0 0 200 200">
+        <circle class="progress-ring-bg" cx="100" cy="100" r="88" />
+        <circle class="progress-ring-fill" cx="100" cy="100" r="88" id="progress-circle" />
+      </svg>
+      <div class="timer-text" id="timer">25:00</div>
+      <div class="timer-label" id="timer-label">专注工作</div>
+    </div>
+
+    <div class="controls">
+      <button class="ctrl-btn" id="btn-toggle">▶ 开始</button>
+      <button class="ctrl-btn secondary" id="btn-reset">↺ 重置</button>
+    </div>
+
+    <div class="session-info">
+      <div class="mode-tabs">
+        <button class="mode-tab active" data-mode="work">🍅 工作 25分钟</button>
+        <button class="mode-tab" data-mode="break">☕ 休息 5分钟</button>
+        <button class="mode-tab" data-mode="long-break">🌴 长休息 15分钟</button>
+      </div>
+      <div class="stats">
+        <span>今日完成: <strong id="count">0</strong> 个番茄</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
